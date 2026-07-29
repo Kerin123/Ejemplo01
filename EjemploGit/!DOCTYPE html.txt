@@ -12,8 +12,8 @@
             var precio = parseFloat(document.getElementById('precio').value);
 
             // Verificar que se haya ingresado un precio
-            if (isNaN(precio) || precio <= 0) {
-                alert("Por favor, ingrese un precio válido.");
+            if (isNaN(precio) || precio <= 100) {
+                alert("Por favor, ingrese un precio no válido.");
                 return;
             }
 
